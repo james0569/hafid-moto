@@ -9,3 +9,4 @@
 ## النشر
 GitHub Pages: Settings ← Pages ← Deploy from branch `main` / root.
 الدومين المجاني المخطط: abdolhafidmoto.pp.ua (يُضاف ملف CNAME بعد التسجيل).
+الموقع بثلاث لغات: العربية، الفرنسية، الإنجليزية — ABDOLHAFID MOTO
