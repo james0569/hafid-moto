@@ -361,7 +361,47 @@ body>nav .callbtn{background:var(--gold)!important;color:#111!important;border-r
 .hero .bg{width:100%!important;height:min(54vh,560px);min-height:300px;margin:0}
 .ref-bottomnav{position:fixed!important;top:auto!important;left:12px;right:12px;bottom:12px;background:rgba(18,18,18,.94)!important}
 @media(max-width:760px){body>nav .links{display:none;position:absolute;top:64px;left:12px;right:12px;flex-direction:column;background:#101010;border:1px solid #2a2a2a;border-radius:18px;padding:16px}body.menu-open>nav .links{display:flex}body>nav .callbtn{display:none}}
-</style><style id="ref-fix2">.hero{display:flex!important;flex-direction:column!important;min-height:0!important}.hero>*{position:relative!important;inset:auto!important;transform:none!important}.hero>.wrap{order:1!important;display:block!important;text-align:center!important;width:100%}.hero>picture{order:2!important}.hero>.cta-row{order:3!important}.hero .lead,.hero .areas{position:static!important;width:auto!important;max-width:680px;margin-inline:auto}.ref-badge{white-space:nowrap}</style></head>
+</style><style id="ref-fix2">.hero{display:flex!important;flex-direction:column!important;min-height:0!important}.hero>*{position:relative!important;inset:auto!important;transform:none!important}.hero>.wrap{order:1!important;display:block!important;text-align:center!important;width:100%}.hero>picture{order:2!important}.hero>.cta-row{order:3!important}.hero .lead,.hero .areas{position:static!important;width:auto!important;max-width:680px;margin-inline:auto}.ref-badge{white-space:nowrap}</style><style id="ref-fix3">
+:root{--gold:#d9b64f;--bg:#000;--card:#15151c;--line:#26262e}
+html,body{background:#000!important}body{padding-bottom:96px}
+body>nav,.hero,section.block,.block,.strip,footer{max-width:480px;margin-inline:auto;background:#000!important}
+.wrap{max-width:480px!important;padding-inline:16px!important}
+body>nav{border-bottom:0}body>nav .wrap{min-height:56px;padding-inline:14px!important;gap:10px}
+body>nav .brand{font-size:0;gap:0}body>nav .brand img{width:34px;height:34px}
+body>nav .links,body>nav .callbtn,body>nav .lang-switch{display:none!important}
+body.menu-open>nav .links{display:flex!important;position:absolute;top:56px;left:12px;right:12px;flex-direction:column;background:#101016;border:1px solid #26262e;border-radius:16px;padding:14px;z-index:1200}
+body.menu-open>nav .lang-switch{display:flex!important;position:absolute;top:290px;left:26px;z-index:1201}
+body>nav .ref-icon{border:0;background:transparent;color:#fff;width:36px;height:36px}
+body>nav .ref-icon:last-child{margin-inline-start:0}body>nav .brand{margin-inline-end:auto}
+.hero{padding:26px 0 18px;background:#000!important}
+.hero>.wrap{text-align:left!important;direction:ltr}
+.hero h1{color:#fff!important;font-size:4.35rem;line-height:.92;letter-spacing:-.045em;transform:scaleX(.86);transform-origin:left center;text-align:left}
+.hero h1 .hl{color:#fff!important}
+.ref-badge{margin-top:14px;font-size:.62rem;letter-spacing:.12em;padding:7px 12px;background:var(--gold);color:#000}
+.hero .lead{display:none!important}.hero .areas{display:none!important}
+.hero>picture{width:100%!important;margin:22px 0 0!important}
+.hero .bg{width:100%!important;height:340px;min-height:0;border:0!important;border-radius:0!important;object-fit:cover}
+.hero>.cta-row{order:3;justify-content:flex-start!important;width:100%!important;padding-inline:16px;margin:16px 0 0!important;direction:ltr}
+.hero>.cta-row .btn{padding:9px 18px;font-size:.82rem}
+.strip{display:none!important}.wa-float{display:none!important}
+section.block,.block{padding:26px 0}
+#catalog .sec-head{display:none!important}
+.ref-fleet{color:#8a8a92;font-size:.72rem;letter-spacing:.2em;margin:6px 0 14px;text-align:left}
+.toolbar{margin:0 0 14px;gap:8px}.toolbar input{flex:1;min-width:150px;padding:10px 14px;font-size:.85rem}.chip{padding:8px 13px;font-size:.82rem}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px}
+.bike{background:#15151c!important;border:1px solid #26262e;border-radius:18px;padding:8px}
+.bike .visual{aspect-ratio:auto;background:transparent;display:flex;flex-direction:column}
+.bike .visual img{height:128px;border-radius:13px;object-fit:cover;order:1}
+.bike .badge{position:static!important;order:2;align-self:flex-start;margin:10px 2px 0;background:var(--gold);color:#000;font-size:.58rem;padding:4px 8px}
+.bike .dots,.bike .zoomhint{display:none!important}
+.bike .body{padding:8px 4px 4px;gap:5px}.bike h3{font-size:.92rem}.bike .desc{font-size:.78rem;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.bike .actions .btn{padding:8px 10px;font-size:.75rem}
+.cats{grid-template-columns:repeat(2,1fr)}.cat img{height:120px}
+.sec-head h2{font-size:1.7rem}.cards,.why-grid,.svc-grid{grid-template-columns:1fr}
+.ref-bottomnav{max-width:452px;left:14px;right:14px;bottom:12px;background:#101016!important;border:1px solid #26262e;border-radius:22px;padding:10px 12px}
+.ref-bottomnav a{width:42px;height:42px}.ref-bottomnav a.call{flex:1;max-width:150px;height:46px;border-radius:999px;background:var(--gold);color:#000}
+@media(min-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.cats{grid-template-columns:repeat(2,1fr)}}
+</style><style id="ref-fix4">#catalog,section{background:#000!important}.hero{padding-top:10px}.wa,.wa-btn,.whatsapp,.whatsapp-float,.float-wa,body>a[href*="wa.me"]{display:none!important}</style><style id="ref-fix5">.hero{padding:14px 0 16px!important;gap:0!important}.hero>.wrap{padding-block:0!important;margin-block:0!important;min-height:0!important}.hero>picture{margin-top:18px!important}</style></head>
 <body>
 
 <nav>
@@ -1238,5 +1278,5 @@ g.innerHTML='<svg viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6z"/><path d="M9 8a
 var hero=document.querySelector('.hero'),cta=document.querySelector('.hero .cta-row');
 if(hero&&cta)hero.appendChild(cta);
 })();
-</script></body>
+</script><script id="ref-fix3-js">(function(){var c=document.getElementById('cats'),k=document.getElementById('catalog');if(c&&k&&c.compareDocumentPosition(k)&4)k.after(c);})();</script></body>
 </html>
